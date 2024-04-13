@@ -11,10 +11,9 @@ Welcome to the CINNAMONBEAR Wiki! This wiki contains documentation and guides fo
    - [Sending Files](#sending-files)
    - [Receiving Messages](#receiving-messages)
    - [Receiving Files](#receiving-files)
-4. [FAQ](#faq)
-5. [Code](#code)
-6. [Contributing](#contributing)
-7. [License](#license)
+4. [Code](#code)
+5. [Contributing](#contributing)
+6. [License](#license)
 
 ## Introduction
 
@@ -22,29 +21,25 @@ CINNAMONBEAR is a simple peer-to-peer messaging and file transfer software built
 
 ## Installation
 
-To install CINNAMONBEAR, please refer to the [Installation Guide](Installation-Guide.md).
+To install CINNAMONBEAR, please refer to the [Installation Guide](https://github.com/dinde451/CINNAMON-BEAR/wiki/Installation%E2%80%90Guide).
 
 ## Usage
 
 ### Sending Messages
 
-To send a message using CINNAMONBEAR, follow the steps outlined in the [Sending Messages Guide](Sending-Messages-Guide.md).
+To send a message using CINNAMONBEAR, follow the steps outlined in the [Sending Messages Guide](https://github.com/dinde451/CINNAMON-BEAR/wiki/Sending-Messages-Guide).
 
 ### Sending Files
 
-To send a file using CINNAMONBEAR, follow the steps outlined in the [Sending Files Guide](Sending-Files-Guide.md).
+To send a file using CINNAMONBEAR, follow the steps outlined in the [Sending Files Guide](https://github.com/dinde451/CINNAMON-BEAR/wiki/Sending-Files-Guide).
 
 ### Receiving Messages
 
-To receive messages using CINNAMONBEAR, follow the steps outlined in the [Receiving Messages Guide](Receiving-Messages-Guide.md).
+To receive messages using CINNAMONBEAR, follow the steps outlined in the [Receiving Messages Guide](https://github.com/dinde451/CINNAMON-BEAR/wiki/Receiving-Guide).
 
 ### Receiving Files
 
-To receive files using CINNAMONBEAR, follow the steps outlined in the [Receiving Files Guide](Receiving-Files-Guide.md).
-
-## FAQ
-
-Have questions? Check out the [FAQ](FAQ.md) for answers to common questions.
+To receive files using CINNAMONBEAR, follow the steps outlined in the [Receiving Files Guide](https://github.com/dinde451/CINNAMON-BEAR/wiki/Receiving-Guide).
 
 ## Code
 
@@ -63,9 +58,9 @@ Once you have downloaded or cloned the repository, you can explore the source co
 
 ## Contributing
 
-Contributions to CINNAMONBEAR are welcome! Please read the [Contributing Guidelines](Contributing-Guidelines.md) before contributing.
+Contributions to CINNAMONBEAR are welcome! Please read the [Contributing Guidelines](https://github.com/dinde451/CINNAMON-BEAR/wiki/Contributing-Guidelines) before contributing.
 
 ## License
 
-CINNAMONBEAR is licensed under the Apache License 2.0. See the [LICENSE](LICENSE) file for details.
+CINNAMONBEAR is licensed under the Apache License 2.0. See the [LICENSE](https://github.com/dinde451/CINNAMON-BEAR/blob/main/LICENSE) file for details.
 
