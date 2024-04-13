@@ -1,6 +1,7 @@
 # CINNAMONBEAR Wiki
 
 Welcome to the CINNAMONBEAR Wiki! This wiki contains documentation and guides for using the CINNAMONBEAR peer-to-peer messaging and file transfer software.
+CINNAMONBEAR only work for computer inside your network, but you should be able to use CINNAMONBEAR through a VLAN (Virtual Local Area Network). For creating a VLAN you should start to check a tools like [RadminVPN](https://www.radmin-vpn.com/).
 
 ## Table of Contents
 
